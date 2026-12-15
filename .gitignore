@@ -1,0 +1,32 @@
+# Dependencies & Secrets
+node_modules/
+.pnp
+.pnp.js
+.env
+.env.*
+!.env.example
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+coverage/
+tsconfig.tsbuildinfo
+
+# Supabase local
+supabase/.temp/
+supabase/.branches/
+
+# Flutter / Mobile
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+*.iml
+
+# OS & Editors
+.DS_Store
+*.log
+.vscode/
+.idea/
